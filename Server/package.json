@@ -9,11 +9,11 @@
     "deploy": "twilio-run deploy"
   },
   "devDependencies": {
-    "body-parser": "^1.18.2",
+    "body-parser": "^1.20.3",
     "dotenv": "^4.0.0",
-    "express": "^4.15.2",
-    "twilio": "^3.60.0",
-    "twilio-run": "^2.0.0"
+    "express": "^4.21.2",
+    "twilio": "^5.10.5",
+    "twilio-run": "^4.2.0"
   },
   "engines": {
     "node": "10.17.0"
